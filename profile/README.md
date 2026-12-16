@@ -72,7 +72,7 @@ no app WhatsApp Business do celular ao mesmo tempo, pela Coexistência do WhatsA
 
 Serve para quem já construiu uma automação, um chatbot ou um agente de IA no WhatsApp e
 quer rodar na API oficial em vez de um cliente não oficial feito por engenharia reversa.
-Sem CNPJ para conectar, e números ilimitados nos planos pagos.
+Sem CNPJ para conectar, e números ilimitados em todos os planos, inclusive no teste grátis.
 
 - [Comece grátis][register]
 - [Site][home-pt] e [preços][pricing-pt]
