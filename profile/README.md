@@ -83,8 +83,8 @@ O ZapClaw é um produto da CHARLES BERTI TECNOLOGIA DA INFORMAÇÃO LTDA
 (CNPJ 66.037.451/0001-01), São Paulo, Brasil, a mesma empresa que publica o
 [Monely](https://monely.app).
 
-WhatsApp é marca registrada da Meta Platforms, Inc. O ZapClaw não tem vínculo com a Meta
-nem é endossado por ela.
+WhatsApp é marca registrada da Meta Platforms, Inc. O ZapClaw é um produto independente e
+não é patrocinado nem endossado pela Meta.
 
 [home]: https://zapclaw.app/?utm_source=github&utm_medium=referral&utm_campaign=org-profile
 [home-pt]: https://zapclaw.app/pt/?utm_source=github&utm_medium=referral&utm_campaign=org-profile
